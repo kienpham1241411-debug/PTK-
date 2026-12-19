@@ -1,0 +1,16 @@
+
+fruitBox.Parent = panel
+randomBtn.Parent = panel
+result.Parent = panel
+
+panel.ClipsDescendants = false
+
+randomBtn.MouseButton1Click:Connect(function()
+    local fruit = fruitBox.Text
+    if fruit == "" then
+        result.Text = "Hay nhap ten trai!"
+    else
+        result.Text = "KET QUA: " .. fruit
+    end
+    result.Visible = true
+end)
